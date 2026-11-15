@@ -89,7 +89,7 @@
 			<link>https://marzer.github.io/blog_2026_08_23.html</link>
 			<guid isPermaLink="false">tag:marzer.github.io,2026-08-23:blog_2026_08_23</guid>
 			<pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
-			<description>Terrain as a document instead of a mesh, a physical atmosphere driven by the scene's own clock, and a moon bug only a number could catch.</description>
+			<description>Terrain as a document, a physical atmosphere driven by the scene's clock, and a moon bug only a number could catch.</description>
 			<dc:creator>Mark Gillard</dc:creator>
 			<category>c++</category>
 			<category>gamedev</category>
