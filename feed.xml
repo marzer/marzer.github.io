@@ -5,7 +5,20 @@
 		<link>https://marzer.github.io/</link>
 		<description>Personal devblog of Mark 'marzer' Gillard</description>
 		<atom:link href="https://marzer.github.io/feed.xml" rel="self" type="application/rss+xml" />
-		<pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+		<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+		<item>
+			<title>gg, weeks 17 to 19: a factory, and a gate in the woods</title>
+			<link>https://marzer.github.io/blog_2026_12_08.html</link>
+			<guid isPermaLink="false">tag:marzer.github.io,2026-12-08:blog_2026_12_08</guid>
+			<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+			<description>The desktop learns to work with nobody at it, and Harbinger gets a title screen, four forests, a gate that builds itself and a boss.</description>
+			<dc:creator>Mark Gillard</dc:creator>
+			<category>c++</category>
+			<category>gamedev</category>
+			<category>engine</category>
+			<category>harbinger</category>
+			<category>claude</category>
+		</item>
 		<item>
 			<title>gg, week 16: Harbinger, particles, and an animation graph</title>
 			<link>https://marzer.github.io/blog_2026_11_16.html</link>

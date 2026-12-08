@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8"/>
+  <title>Blog » gg, weeks 17 to 19: a factory, and a gate in the woods | marzer.github.io Personal devblog of Mark 'marzer' Gillard</title>
+  <link href="favicon-light.png" rel="icon" type="image/png"/>
+  <link href="blog_2026_11_16.html" rel="next"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#cb4b16" name="theme-color"/>
+  <link href="poxy/poxy.css" referrerpolicy="no-referrer" rel="stylesheet"/>
+  <script src="poxy/poxy.js"></script>
+  <script>initialize_theme("light");</script>
+  <meta content="gg, weeks 17 to 19: a factory, and a gate in the woods" name="twitter:title"/>
+  <meta content="gg, weeks 17 to 19: a factory, and a gate in the woods" property="og:title"/>
+  <meta content="marzer.github.io" itemprop="name"/>
+  <meta content="Mark Gillard" name="author"/>
+  <meta content="Mark Gillard" property="article:author"/>
+  <meta content="The desktop learns to work with nobody at it, and Harbinger gets a title screen, four forests, a gate that builds itself and a boss." name="description"/>
+  <meta content="The desktop learns to work with nobody at it, and Harbinger gets a title screen, four forests, a gate that builds itself and a boss." name="twitter:description"/>
+  <meta content="The desktop learns to work with nobody at it, and Harbinger gets a title screen, four forests, a gate that builds itself and a boss." property="og:description"/>
+  <meta content="Personal devblog of Mark 'marzer' Gillard" itemprop="description"/>
+  <meta content="telephone=no" name="format-detection"/>
+  <meta content="Poxy v0.27.2" name="generator"/>
+  <meta content="strict-origin-when-cross-origin" name="referrer"/>
+  <link href="feed.xml" rel="alternate" title="marzer.github.io blog" type="application/rss+xml"/>
+<meta content="article" property="og:type"/><meta content="2026-12-08" property="article:published_time"/><meta content="c++" property="article:tag"/><meta content="gamedev" property="article:tag"/><meta content="engine" property="article:tag"/><meta content="harbinger" property="article:tag"/><meta content="claude" property="article:tag"/><link href="https://marzer.github.io/blog_2026_12_08.html" rel="canonical"/><meta content="https://marzer.github.io/blog_2026_12_08.html" property="og:url"/></head>
+<body class="poxy-has-toc">
+<header><nav id="navigation">
+  <div class="m-container">
+    <div class="m-row">
+      <a class="m-col-t-8 m-col-m-none m-left-m" href="index.html" id="m-navbar-brand">marzer.github.io <span class="m-thin">Personal devblog of Mark 'marzer' Gillard</span></a>
+      <div class="m-col-t-4 m-hide-m m-text-right m-nopadr">
+        <a class="m-doc-search-icon" href="#search" onclick="return showSearch()" title="Search"><svg style="height: 0.9rem;" viewBox="0 0 16 16">
+          <path d="m6 0c-3.31 0-6 2.69-6 6 0 3.31 2.69 6 6 6 1.49 0 2.85-0.541 3.89-1.44-0.0164 0.338 0.147 0.759 0.5 1.15l3.22 3.79c0.552 0.614 1.45 0.665 2 0.115 0.55-0.55 0.499-1.45-0.115-2l-3.79-3.22c-0.392-0.353-0.812-0.515-1.15-0.5 0.895-1.05 1.44-2.41 1.44-3.89 0-3.31-2.69-6-6-6zm0 1.56a4.44 4.44 0 0 1 4.44 4.44 4.44 4.44 0 0 1-4.44 4.44 4.44 4.44 0 0 1-4.44-4.44 4.44 4.44 0 0 1 4.44-4.44z" id="m-doc-search-icon-path"></path>
+        </svg></a>
+        <a href="#navigation" id="m-navbar-show" title="Show navigation"></a>
+        <a href="#" id="m-navbar-hide" title="Hide navigation"></a>
+      </div>
+      <div class="m-col-t-12 m-show-m m-col-m-none m-right-m" id="m-navbar-collapse">
+        <div class="m-row">
+          <ol class="m-col-t-6 m-col-m-none">
+            <li><a href="pages.html">Pages</a></li>
+            <li><a class="poxy-icon repo github poxy-external" href="https://github.com/marzer/marzer.github.io" target="_blank" title="View on GitHub"><svg id="poxy-icon-repo" version="1.1" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg"><path d="M25,1.23a24.37,24.37,0,0,0-7.7,47.5C18.51,49,19,48.2,19,47.56s0-2.12,0-4.15c-6.78,1.47-8.21-3.27-8.21-3.27C9.61,37.33,8,36.58,8,36.58c-2.21-1.51.17-1.48.17-1.48a5.12,5.12,0,0,1,3.73,2.51c2.17,3.72,5.7,2.65,7.09,2a5.25,5.25,0,0,1,1.55-3.26c-5.41-.61-11.1-2.7-11.1-12A9.41,9.41,0,0,1,12,17.79a8.75,8.75,0,0,1,.24-6.45s2-.66,6.7,2.49a23.1,23.1,0,0,1,12.2,0c4.66-3.15,6.7-2.49,6.7-2.49A8.75,8.75,0,0,1,38,17.79a9.41,9.41,0,0,1,2.51,6.54c0,9.36-5.7,11.42-11.13,12a5.83,5.83,0,0,1,1.65,4.51c0,3.26,0,5.89,0,6.69,0,.65.44,1.41,1.68,1.17A24.38,24.38,0,0,0,25,1.23Z" fill="currentColor"></path></svg></a></li>
+          </ol>
+          <ol class="m-col-t-6 m-col-m-none" start="3">
+            <li><a class="poxy-icon theme" href="javascript:void(null);" id="poxy-theme-switch" onclick="toggle_theme(); return false;" role="button" title="Toggle dark and light themes"><svg id="poxy-theme-switch-img" version="1.1" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><circle cx="185.6708" cy="183.8122" fill="currentColor" r="65.625"></circle><path d="M185.6708,87.5622a13.1256,13.1256,0,0,0,13.125-13.125V52.5622a13.125,13.125,0,1,0-26.25,0v21.875A13.1257,13.1257,0,0,0,185.6708,87.5622Z" fill="currentColor"></path><path d="M99.051,115.7519a13.1236,13.1236,0,1,0,18.56-18.56L102.1442,81.726a13.1236,13.1236,0,0,0-18.5595,18.56Z" fill="currentColor"></path><path d="M89.4208,183.8122a13.1257,13.1257,0,0,0-13.125-13.125H54.4208a13.125,13.125,0,0,0,0,26.25h21.875A13.1256,13.1256,0,0,0,89.4208,183.8122Z" fill="currentColor"></path><path d="M99.051,251.8725,83.5847,267.3431a13.1236,13.1236,0,1,0,18.56,18.56l15.4663-15.4706a13.1236,13.1236,0,1,0-18.5595-18.56Z" fill="currentColor"></path><path d="M185.6708,280.0622a13.1258,13.1258,0,0,0-13.125,13.125v21.875a13.125,13.125,0,0,0,26.25,0v-21.875A13.1257,13.1257,0,0,0,185.6708,280.0622Z" fill="currentColor"></path><path d="M272.2907,251.8725a13.1236,13.1236,0,1,0-18.56,18.56l15.4663,15.4706a13.1236,13.1236,0,1,0,18.56-18.56Z" fill="currentColor"></path><path d="M330.0458,183.8122a13.1257,13.1257,0,0,0-13.125-13.125h-21.875a13.125,13.125,0,0,0,0,26.25h21.875A13.1256,13.1256,0,0,0,330.0458,183.8122Z" fill="currentColor"></path><path d="M263.0109,119.5971a13.0824,13.0824,0,0,0,9.28-3.8452l15.4663-15.4663a13.1236,13.1236,0,1,0-18.56-18.56L253.7312,97.1923a13.125,13.125,0,0,0,9.28,22.4048Z" fill="currentColor"></path><path d="M456.9379,401.6714a63.97,63.97,0,0,1-14.9963,7.2055c-19.6448,6.5283-41.8787,2.9566-58.1439-9.8523a68.9311,68.9311,0,0,1-10.835-10.8339c-12.8088-16.2663-16.3806-38.5-9.8523-58.1471a63.8444,63.8444,0,0,1,7.2077-14.9931,8.8036,8.8036,0,0,0-10.1172-13.3034,87.5188,87.5188,0,1,0,110.0372,110.04A8.8,8.8,0,0,0,456.9379,401.6714Z" fill="currentColor"></path></svg></a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li class="m-show-m"><a class="m-doc-search-icon" href="#search" onclick="return showSearch()" title="Search"><svg style="height: 0.9rem;" viewBox="0 0 16 16">
+              <use href="#m-doc-search-icon-path"></use>
+            </svg></a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav></header>
+<main><article>
+  <div class="m-container m-container-inflatable">
+    <div class="m-row">
+      <div class="m-col-l-10 m-push-l-1">
+        <h1>
+          <span class="m-breadcrumb"><a href="blog.html">Blog</a> »</span>
+          gg, weeks 17 to 19: a factory, and a gate in the woods
+        </h1><div class="poxy-post-meta"><time class="poxy-post-date" datetime="2026-12-08">8 December 2026</time><span class="poxy-post-tags"><a class="poxy-tag" href="blog_tag_cpp.html">c++</a><a class="poxy-tag" href="blog_tag_gamedev.html">gamedev</a><a class="poxy-tag" href="blog_tag_engine.html">engine</a><a class="poxy-tag" href="blog_tag_harbinger.html">harbinger</a><a class="poxy-tag" href="blog_tag_claude.html">claude</a></span></div>
+        <p>The desktop learns to work with nobody at it, and Harbinger gets a title screen, four forests, a gate that builds itself and a boss.</p>
+        <nav class="m-block m-default poxy-toc" id="poxy-toc">
+          <h3>Contents</h3>
+          <ul>
+            <li><a href="#blog_2026_12_08_the_factory">The factory</a></li>
+            <li><a href="#blog_2026_12_08_finding_a_sound_by_describing_it">Finding a sound by describing it</a></li>
+            <li><a href="#blog_2026_12_08_menus">Menus</a></li>
+            <li><a href="#blog_2026_12_08_four_forests">Four forests</a></li>
+            <li><a href="#blog_2026_12_08_withering">Withering</a></li>
+            <li><a href="#blog_2026_12_08_building">Building</a></li>
+            <li><a href="#blog_2026_12_08_the_gate">The gate</a></li>
+            <li><a href="#blog_2026_12_08_night">Night</a></li>
+            <li><a href="#blog_2026_12_08_the_laptop_again">The laptop, again</a></li>
+            <li><a href="#blog_2026_12_08_odds_and_ends">Odds and ends</a></li>
+            <li><a href="#blog_2026_12_08_where_it_stands">Where it stands</a></li>
+            <li><a href="#blog_2026_12_08_credits">Credits</a></li>
+          </ul>
+        </nav>
+<p>When the last post went up, Harbinger was a jam game I'd decided to keep, with a wagon standing in for its gate. Three weeks later it has a title screen, four forests, a gate that builds itself and a boss, and most of this post is pictures of those.</p><a class="poxy-lightbox" href="blog/2026-12-08/title.jpg"><img alt="a title screen reading Harbinger in gothic lettering, with Play, Talents, Settings and Quit buttons beside a bearded warlock holding a glowing staff in a pine forest" class="m-image" src="blog/2026-12-08/title.jpg"/></a><p><em>The title screen. The warlock is standing in whichever forest you played last.</em></p><div class="poxy-video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/atq7oXOuAwk" title="Harbinger: a full run on Pinewood"></iframe></div><p><em>A whole run on Pinewood, if you'd sooner watch than read.</em></p><p>The other thing that happened is that the desktop learned to get on with the engine by itself.</p><section id="blog_2026_12_08_the_factory"><h2><a href="#blog_2026_12_08_the_factory">The factory</a></h2><p>Everything up to now was built with me at the keyboard, steering <a class="poxy-external" href="https://claude.com/claude-code" target="_blank">Claude Code</a> through one batch of work at a time. The factory is what happens when I'm not there. It's a supervisor running as a service on the desktop that takes an entry off a queue and walks it through a pipeline of Claude sessions with nobody watching.</p><p>An entry can be a line from the to-do list, a note I took while playing, or the next stage of one of the plans. One session plans the change, a second checks the design, and the first comes back to build it. The tests gate it, and then fresh sessions read the result cold: one the code, one the prose, and one the interface if it touched any, by opening it and using it. Whatever they find goes back to the session that built it. Once everything passes, the factory commits the item and takes the next one.</p><p>I steer it from a dashboard, where I can reorder the queue, answer the questions that have piled up, and set how much of the machine and of the week's usage it's allowed. It freezes the moment I start the game, hands the tree back when I ask for it, and never pushes anything.</p><p>For the first few days most of what the factory built was the factory. After that it got on with things I actually wanted: shaders validated on the GPU, a GPU stall that reports which part of the frame it happened in, a good slice of Harbinger's design, and the sound search below.</p></section><section id="blog_2026_12_08_finding_a_sound_by_describing_it"><h2><a href="#blog_2026_12_08_finding_a_sound_by_describing_it">Finding a sound by describing it</a></h2><p>Harbinger needs a lot of sounds, and I own two libraries that are far too big to audition by hand. Imphenzia's <a class="poxy-external" href="https://www.imphenzia.com/universal-sound-fx" target="_blank">Universal Sound FX</a> is about ten thousand files, and one part of this year's <a class="poxy-external" href="https://sonniss.com/gameaudiogdc" target="_blank">Sonniss GDC bundle</a> adds a few hundred long ones.</p><p>Building a sound pack now runs every file through Meta's Perception Encoder audio models and keeps the embeddings beside the pack. A script searches them by description or by example, and writes a page where I can listen to the shortlist and tick the takes I want. None of it ships. A game still plays a sound document somebody wrote, and the search only decides what goes in it.</p></section><section id="blog_2026_12_08_menus"><h2><a href="#blog_2026_12_08_menus">Menus</a></h2><a class="poxy-lightbox" href="blog/2026-12-08/run_sheet.jpg"><img alt="a new run sheet listing four stages, two difficulty settings, three classes and two lanterns in dark framed panels, with Back and Start buttons at the bottom right" class="m-image" src="blog/2026-12-08/run_sheet.jpg"/></a><p><em>Setting up a run. The crowns beside Talents are the kingdom's pay, and they buy things between runs.</em></p><p>A run is set up on one sheet now: the stage, the setting, the class, a lantern and a relic. The frames are Poneti's <a class="poxy-external" href="https://poneti.itch.io/gothic-ui-2" target="_blank">Gothic UI 2</a>, the icons are from the same artist's 6000 Fantasy Icons, and the type is <a class="poxy-external" href="https://github.com/Omnibus-Type/Grenze-Gotisch" target="_blank">Grenze Gotisch</a> and <a class="poxy-external" href="https://github.com/Omnibus-Type/Texturina" target="_blank">Texturina</a> from Omnibus-Type.</p><p>On the engine's side, the flat UI now draws framed panels and icons out of a theme file that sits beside the game, and saving that file restyles a running session.</p></section><section id="blog_2026_12_08_four_forests"><h2><a href="#blog_2026_12_08_four_forests">Four forests</a></h2><a class="poxy-lightbox" href="blog/2026-12-08/stages.jpg"><img alt="four forest clearings in a grid: green pines, red and orange birches, crimson dead trees, and tall dark firs, each with a small figure and glowing purple crystals" class="m-image" src="blog/2026-12-08/stages.jpg"/></a><p><em>Pinewood, Birchmoor, Deadwood and Frostwood, each on a quiet afternoon.</em></p><p>A stage is a forest about 220 m across, with five or so glades joined by trails. The ground is generated, and each run opens a different set of glades and trails. The rest are overgrown until you wither a way through.</p><p>Pinewood is where you learn. The other three each make the nights harder in their own way: Birchmoor is a mire that things climb out of, Deadwood gets lightning, and Frostwood has a blizzard under a sun that never sets.</p><p>The washed-out colour is a look, which is a new kind of asset: a document listing passes to run over the frame and a grading table to finish with. Harbinger's is a vignette, some grain and a muted palette, a bit after <a class="poxy-external" href="https://en.wikipedia.org/wiki/Don%27t_Starve" target="_blank">Don't Starve</a>. The lighting underneath is the engine's, untouched.</p></section><section id="blog_2026_12_08_withering"><h2><a href="#blog_2026_12_08_withering">Withering</a></h2><a class="poxy-lightbox" href="blog/2026-12-08/ichor.jpg"><img alt="a warlock seen from the side in a pine forest, purple flecks drifting off his clothes, with a dark cracked patch of ground behind him" class="m-image" src="blog/2026-12-08/ichor.jpg"/></a><p><em>Carrying 42 ichor out of a possible 42, which is why he's shedding flecks.</em></p><p>Last time, the one real hole was that a game couldn't harvest what a terrain scatters, because scatter isn't made of entities, and Harbinger had to grow its vegetation by hand. That's fixed in the engine. A game can ask what's growing near a point and take one thing away, after which it's gone from the picture, from collision and from every query, and a replay removes it at the same tick.</p><p>So everything that grows in a stage is ordinary scatter, and all of it can be withered. You carry the ichor on you, it shows as a dark haze that thickens as you fill up, and what you can't hold stays on the ground where it fell.</p></section><section id="blog_2026_12_08_building"><h2><a href="#blog_2026_12_08_building">Building</a></h2><a class="poxy-lightbox" href="blog/2026-12-08/build.jpg"><img alt="a translucent purple tree-shaped totem standing on a glowing runic circle in front of a warlock, with a prompt offering to build a crystal totem for 55 ichor" class="m-image" src="blog/2026-12-08/build.jpg"/></a><p><em>About to spend 55 ichor on a crystal totem.</em></p><p>The build guide used to be the structure's own model with a glow on it. Now it's a facsimile in swirling ichor over a runic circle, and it fills in while you hold the button.</p><p>Both are shaders that belong to the game. An entity can be drawn through a Slang module the game supplies, and the engine brings the vertex stage, the lighting and the sorting against everything else that's transparent. The gate's beam further down is the same mechanism on a few plain cylinders.</p></section><section id="blog_2026_12_08_the_gate"><h2><a href="#blog_2026_12_08_the_gate">The gate</a></h2><p>A gate only stands on a ley anchor, a ring of old stones, and each stage has three. You pick one, pay for it, and from then on everything in the forest knows where you are. The gate builds itself over five nights, one piece at each dawn it survives to see.</p><a class="poxy-lightbox" href="blog/2026-12-08/gate_stages.jpg"><img alt="a stone gate shown in five stages by day and by night: a round dais, one pillar, a pillar with half an arch, a full arch with a keystone, and the arch crowned with purple crystals, its runes glowing at night" class="m-image" src="blog/2026-12-08/gate_stages.jpg"/></a><p><em>The five parts, by day and by night.</em></p><p>No pack I own has a gate in it, and nothing on this laptop can open a <code>.blend</code>. So the gate, the standing stones, the altars and the lanterns all come out of a Python script: low-poly meshes with a painted atlas, some weathering, and runes that are meant to look hacked in by hand. A small software renderer draws the proof sheets, so a model can be judged before the engine ever loads it.</p><a class="poxy-lightbox" href="blog/2026-12-08/stones.jpg"><img alt="rows of weathered standing stones carved with runes that glow purple at night, above a squat stone altar on a mossy plinth whose carved lines glow gold" class="m-image" src="blog/2026-12-08/stones.jpg"/></a><p><em>Anchor stones and an altar, off the same script.</em></p><p>A raised gate can be seen from a long way off. A storm turns over it, far above the trees, and a beam comes down out of the eye.</p><a class="poxy-lightbox" href="blog/2026-12-08/beacon.jpg"><img alt="two views of a twisting purple beam rising from a ring of standing stones: from across a glade by day, and looking straight up into a spiral storm at night" class="m-image" src="blog/2026-12-08/beacon.jpg"/></a><p><em>From across the glade, and from underneath. The storm took a few goes.</em></p></section><section id="blog_2026_12_08_night"><h2><a href="#blog_2026_12_08_night">Night</a></h2><a class="poxy-lightbox" href="blog/2026-12-08/night.jpg"><img alt="a figure with a sword fighting a wolf-like creature in heavy rain at night, lit purple by two glowing crystals on a totem, with red-eyed shapes further off" class="m-image" src="blog/2026-12-08/night.jpg"/></a><p><em>The second of the gate's five nights. The two crystals on the left are an upgraded totem.</em></p><p>Nights on a gate are foul on purpose: rain, wind, and a horde that comes from every side while the big push builds up on one. You carry a lantern on your belt, and there are two to choose from.</p><a class="poxy-lightbox" href="blog/2026-12-08/lanterns.jpg"><img alt="the same figure from behind at night, twice: lit all round by a ball-shaped lantern, and throwing a narrow pool of light ahead from a hooded one" class="m-image" src="blog/2026-12-08/lanterns.jpg"/></a><p><em>The round lantern lights everything near you. The beam lantern lights a long way ahead and nothing behind.</em></p><p>The fifth night ends on a boss, and dawn waits until it's dead.</p><a class="poxy-lightbox" href="blog/2026-12-08/boss.jpg"><img alt="a horned giant three times the height of the warlock facing it in a forest clearing" class="m-image" src="blog/2026-12-08/boss.jpg"/></a><p><em>Staged by daylight so there's something to see. It's the brute's model at three times the size until it gets one of its own.</em></p></section><section id="blog_2026_12_08_the_laptop_again"><h2><a href="#blog_2026_12_08_the_laptop_again">The laptop, again</a></h2><p>The last ten days of this were on the laptop, where Harbinger crawled on an Intel integrated GPU. Nearly all of the frame was the lit shader's pixels, so the fixes were about pixels: a tier that shades an opaque surface once for every four pixels, and under it a blockout tier that draws textures under a single sun with no shadows, fog or clouds. Blockout is for blocking out gameplay, and a game's settings menu leaves it out.</p></section><section id="blog_2026_12_08_odds_and_ends"><h2><a href="#blog_2026_12_08_odds_and_ends">Odds and ends</a></h2><ul><li>Every game in the tree builds in the one build directory.</li><li>A crash writes its stack into the log.</li><li>A shipping build compiles the GPU debugging out entirely.</li><li>The factory picks its visual tests from a coverage map, so a change only runs the cases whose code it touched.</li></ul></section><section id="blog_2026_12_08_where_it_stands"><h2><a href="#blog_2026_12_08_where_it_stands">Where it stands</a></h2><p>Harbinger runs from a title screen to a boss, and what's left on its list is mostly art. Husks are plain shapes, the lantern trails behind you without swinging, the gate has no portal in it, and the flying creature is still a sphere with two flapping boxes.</p><p>I'm heading back to the desktop, where the factory and the 3070 are. The traversal slice still hasn't started.</p></section><section id="blog_2026_12_08_credits"><h2><a href="#blog_2026_12_08_credits">Credits</a></h2><p>Everything that isn't engine is bought or borrowed:</p><ul><li>The buildings, props, trees, foliage and rocks are <a class="poxy-external" href="https://quaternius.com/" target="_blank">Quaternius</a> kits: the Medieval Village and Stylized Nature MegaKits, bought as the paid source versions, plus the free Ultimate Stylized Nature set. All of it is released CC0, and he takes Patreon support.</li><li>The characters are Quaternius's too: the Universal Animation Library, Universal Base Characters, the fantasy Modular Character Outfits and the Fantasy Props MegaKit, all CC0. The monsters are his Dungeon Monsters bestiary, whose licence covers using them in a game and not passing them on.</li><li>The weapons are KayKit's Fantasy Weapons Bits by <a class="poxy-external" href="https://kaylousberg.com/" target="_blank">Kay Lousberg</a>, CC0.</li><li>The interface frames and icons are <a class="poxy-external" href="https://poneti.itch.io/" target="_blank">Poneti</a>'s Gothic UI 2 and 6000 Fantasy Icons, bought on itch.io.</li><li>The ground materials are <a class="poxy-external" href="https://polyhaven.com/" target="_blank">Poly Haven</a> textures, CC0.</li><li>The sound effects are Imphenzia's Universal Sound FX, under a purchased licence, and the Sonniss GDC bundle, under its own.</li><li>The type is Grenze Gotisch and Texturina by Omnibus-Type, and <a class="poxy-external" href="https://rsms.me/inter/" target="_blank">Inter</a> by Rasmus Andersson, all under the SIL Open Font License.</li></ul></section>
+        <div class="m-note m-dim m-thin m-text-center"><a class="m-doc" href="blog.html">Blog</a> | <a class="m-doc" href="blog_2026_11_16.html">gg, week 16: Harbinger, particles, and an animation graph »</a></div>
+      </div>
+    </div>
+  </div>
+</article></main>
+<div class="m-doc-search" id="search">
+  <a href="#!" onclick="return hideSearch()"></a>
+  <div class="m-container">
+    <div class="m-row">
+      <div class="m-col-m-8 m-push-m-2">
+        <div class="m-doc-search-header m-text m-small">
+          <div><span class="m-label m-default">Tab</span> / <span class="m-label m-default">T</span> to search, <span class="m-label m-default">Esc</span> to close</div>
+          <div id="search-symbolcount">…</div>
+        </div>
+        <div class="m-doc-search-content">
+          <form>
+            <input autocomplete="off" autofocus="autofocus" disabled="disabled" id="search-input" name="q" placeholder="Loading …" spellcheck="false" type="search"/>
+          </form>
+          <noscript class="m-text m-danger m-text-center">Unlike everything else in the docs, the search functionality <em>requires</em> JavaScript.</noscript>
+          <div class="m-text m-dim m-text-center" id="search-help">
+            <p class="m-noindent">Search for symbols, directories, files, pages or
+            modules. You can omit any prefix from the symbol or file path; adding a
+            <code>:</code> or <code>/</code> suffix lists all members of given symbol or
+            directory.</p>
+            <p class="m-noindent">Use <span class="m-label m-dim">↓</span>
+            / <span class="m-label m-dim">↑</span> to navigate through the list,
+            <span class="m-label m-dim">Enter</span> to go.
+            <span class="m-label m-dim">Tab</span> autocompletes common prefix, you can
+            copy a link to the result using <span class="m-label m-dim">⌘</span>
+            <span class="m-label m-dim">L</span> while <span class="m-label m-dim">⌘</span>
+            <span class="m-label m-dim">M</span> produces a Markdown link.</p>
+          </div>
+          <div class="m-text m-warning m-text-center" id="search-notfound">Sorry, nothing was found.</div>
+          <ul id="search-results"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="search-v2.js"></script><script>install_mcss_search_shim();</script>
+<script async="async" src="searchdata-v2.js"></script>
+<footer><nav>
+  <div class="m-container">
+    <div class="m-row">
+      <div class="m-col-l-10 m-push-l-1">
+        
+<a class="poxy-external" href="https://github.com/marzer/marzer.github.io" target="_blank">GitHub</a>
+• <a class="poxy-external" href="https://github.com/marzer/marzer.github.io/issues" target="_blank">Report an issue</a>
+• <span class="poxy-dead-link">Feed</span>
+<br/><br/>
+Site generated using <a class="poxy-external" href="https://github.com/marzer/poxy/" target="_blank">Poxy</a>
+
+      </div>
+    </div>
+  </div>
+</nav></footer>
+
+
+</body></html>
